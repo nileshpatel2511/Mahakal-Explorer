@@ -5,6 +5,8 @@ Dual-pane file explorer with Wi-Fi Drop for Windows &amp; macOS
 **Mahakal Explorer** is a fast, modern, dual-pane file explorer with built-in **Wi-Fi Drop** for **Windows** and **macOS**.  
 It is free to use for everyone and designed for quick everyday file management and effortless wireless transfers between your computer and phone.
 
+Download : https://github.com/nileshpatel2511/Mahakal-Explorer/releases/tag/v029
+
 ---
 
 ## Features

@@ -37,11 +37,6 @@ Download : https://github.com/nileshpatel2511/Mahakal-Explorer/releases/tag/v029
 1. Download `MahakalExplorer.exe` from the **Releases** page.
 2. Double-click `MahakalExplorer.exe` to run (standalone single-file executable—no installation required).
 
-### macOS
-1. Download the `.dmg` from **Releases** (or build on macOS with `./build-mac-app.sh osx-arm64` / `./build-mac-app.sh osx-x64`).
-2. Drag **Mahakal Explorer.app** to **Applications**.
-3. If macOS Gatekeeper blocks the unsigned app on first launch, right-click the app → **Open** → **Open** (or run `xattr -cr "/Applications/Mahakal Explorer.app"` in Terminal).
-
 ---
 
 ## Keyboard Shortcuts

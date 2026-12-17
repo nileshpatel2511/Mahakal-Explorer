@@ -1,8 +1,8 @@
 # Mahakal-Explorer
-Dual-pane file explorer with Wi-Fi Drop for Windows &amp; macOS
+Dual-pane file explorer with Wi-Fi Drop for Windows 
 # Mahakal Explorer (`v029`)
 
-**Mahakal Explorer** is a fast, modern, dual-pane file explorer with built-in **Wi-Fi Drop** for **Windows** and **macOS**.  
+**Mahakal Explorer** is a fast, modern, dual-pane file explorer with built-in **Wi-Fi Drop** for **Windows**.  
 It is free to use for everyone and designed for quick everyday file management and effortless wireless transfers between your computer and phone.
 
 Download : https://github.com/nileshpatel2511/Mahakal-Explorer/releases/tag/v029
@@ -19,7 +19,7 @@ Download : https://github.com/nileshpatel2511/Mahakal-Explorer/releases/tag/v029
   - Dedicated **COPY**, **CUT**, and **PASTE** buttons right next to the Up arrow in both panes.
   - **Drag & Drop** files or folders from Left Pane → Right Pane or Right Pane → Left Pane to copy seamlessly.
 - **Built-in Wi-Fi Drop (iPhone & Android)**
-  - Transfer files wirelessly between your PC/Mac and any phone over your local Wi-Fi network.
+  - Transfer files wirelessly between your PC and any phone/device.
   - Scan the generated **QR code** from your phone's browser—no cables, accounts, or extra mobile apps required.
 - **Smart File Transfers & Conflict Handling**
   - Live transfer progress bar with transfer speed, file count, and ETA, plus **Pause / Resume / Cancel**.
